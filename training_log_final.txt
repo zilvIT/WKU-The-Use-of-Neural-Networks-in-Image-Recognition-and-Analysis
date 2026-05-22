@@ -1,0 +1,4 @@
+Epoch	TrainLoss	TrainAcc	ValLoss	ValAcc	LR
+
+Test Accuracy: 0.9756
+Best Val Accuracy: 0.9804
